@@ -13,6 +13,9 @@ class TestCountWords(unittest.TestCase):
     def test_single_word(self):
         self.assertEqual(count_words("hello"), 1)
 
+    def test_empty_string(self):
+        self.assertEqual(count_words(""), 0)
+
 
 if __name__ == "__main__":
     unittest.main()
